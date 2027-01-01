@@ -13,13 +13,6 @@ window.HUB_BUILTIN_RESOURCES = [
     url: "https://drive.google.com/drive/u/0/folders/1QTGyWm6q9nLxSjb-SgQyu2e3byrSZZQF"
   },
   {
-    department: "First Year",
-    title: "Assignment – BME",
-    tags: "First Year, Assignment, BME",
-    notes: "First-year BME assignment (PDF).",
-    url: "assets/Assignment-BME.pdf"
-  },
-  {
     department: "Previous Year Questions",
     title: "IET RMLAU PYQs",
     tags: "IET RMLAU, Previous Year Questions, Exam Papers",

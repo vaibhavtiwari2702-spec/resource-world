@@ -10,7 +10,7 @@ A curated academic archive that organises notes, textbooks, and study links by d
 ## Features
 
 - **10 department shelves:** First Year, Computer Science & Engineering, Electronics & Communication Engineering, Electrical Engineering, Civil Engineering, Mechanical Engineering, Information Technology, Artificial Intelligence, Data Science, and Previous Year Questions.
-- **Built-in resources:** 1st Year Resources (Google Drive), Assignment – BME (bundled PDF), and IET RMLAU PYQs (Google Drive).
+- **Built-in resources:** 1st Year Resources (Google Drive) and IET RMLAU PYQs (Google Drive).
 - **Owner sign-in gate:** adding, editing, and deleting resources asks for the owner credentials. This is a client-side gate only — resources you add are stored in your own browser's LocalStorage.
 - **Live clock** in the header showing the local weekday, date, and time.
 - **Design:** deep forest palette, brass accents, a library-photo hero, large department headings, and animated 3D department boxes (disabled for users who prefer reduced motion).
@@ -34,7 +34,6 @@ resource-hub/
 ├── app.js
 ├── data.js
 └── assets/
-    ├── Assignment-BME.pdf
     └── library.jpg
 ```
 
