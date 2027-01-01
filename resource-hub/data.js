@@ -79,6 +79,20 @@ window.HUB_DEPARTMENTS = [
     icon: "monitor"
   },
   {
+    code: "08",
+    title: "Artificial Intelligence",
+    tagline: "Machines that learn, reason, and generate — from foundations to modern applications.",
+    subjects: "Machine Learning, Deep Learning, Neural Networks, Natural Language Processing, Computer Vision",
+    icon: "cpu"
+  },
+  {
+    code: "09",
+    title: "Data Science",
+    tagline: "Turning raw data into clear insight through statistics, analysis, and storytelling.",
+    subjects: "Statistics, Data Analysis, Data Visualization, Python, Big Data",
+    icon: "chart"
+  },
+  {
     code: "PYQ",
     title: "Previous Year Questions",
     tagline: "IET RMLAU previous year question papers, organised for focused exam preparation.",
