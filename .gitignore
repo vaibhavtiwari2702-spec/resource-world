@@ -1,0 +1,19 @@
+# OS / Explorer clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+*.tmp
+
+# Local Folio project (kept on this machine only, not published to this repository)
+/index.html
+/styles.css
+/app.js
+/data.js

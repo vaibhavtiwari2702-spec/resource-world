@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resource World — Curated Academic Archive</title>
+  <meta name="description" content="An elegant, open academic resource world organising notes, textbooks, and study material by department. Designed & developed by Vaibhav Tiwari." />
+  <meta name="author" content="Vaibhav Tiwari" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reusable line icons -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-book" viewBox="0 0 24 24">
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+      <path d="M8 7h8M8 11h5" />
+    </symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" /><path d="m15.8 8.2-2.4 5.2-5.2 2.4 2.4-5.2 5.2-2.4Z" />
+    </symbol>
+    <symbol id="i-code" viewBox="0 0 24 24">
+      <path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+    </symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24">
+      <path d="M4 19v-3M9 19v-6M14 19v-9M19 19V6" />
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24">
+      <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />
+    </symbol>
+    <symbol id="i-arch" viewBox="0 0 24 24">
+      <path d="M4 21V9a8 8 0 0 1 16 0v12M8 21V11a4 4 0 0 1 8 0v10M2 21h20" />
+    </symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1" />
+    </symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="m12 2 2.9 6.2 6.8.9-5 4.8 1.2 6.8-5.9-3.2-5.9 3.2 1.2-6.8-5-4.8 6.8-.9L12 2Z" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" />
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Resource World home">
+        <span class="brand-mark" aria-hidden="true"><svg><use href="#i-book"></use></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Resource World</span>
+          <span class="brand-sub">Curated Academic Archive</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#departments">Departments</a>
+        <a href="#about">About</a>
+        <a href="#creator">Creator</a>
+      </nav>
+      <div class="header-tools">
+        <div class="header-clock" id="headerClock" aria-label="Current local date and time">
+          <span class="clock-dot" aria-hidden="true"></span>
+          <span id="clockDay">—</span><span class="clock-date" id="clockDate"></span>
+          <span class="clock-sep" aria-hidden="true">&middot;</span>
+          <span class="clock-time" id="clockTime">--:-- --</span>
+        </div>
+        <button type="button" class="btn-header-add" id="openAddResourceBtn">+ Add Resource</button>
+        <span class="header-credit">Crafted by <strong>Vaibhav Tiwari</strong></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <svg class="hero-art" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="720" cy="120" r="160" opacity="0.6" />
+          <circle cx="720" cy="120" r="260" opacity="0.45" />
+          <circle cx="720" cy="120" r="370" opacity="0.32" />
+          <circle cx="720" cy="120" r="490" opacity="0.22" />
+          <circle cx="720" cy="120" r="620" opacity="0.14" />
+          <circle cx="720" cy="120" r="760" opacity="0.09" />
+          <path d="M0 120h1440M720 0v620" opacity="0.18" />
+          <path d="M0 480h1440M0 540h1440" opacity="0.12" />
+        </g>
+        <g stroke-width="1" opacity="0.45">
+          <path d="M40 620 C80 540 120 480 190 430" />
+          <path d="M70 565 Q50 545 42 520 M92 530 Q70 510 65 485 M118 498 Q98 478 96 452 M148 468 Q132 446 132 422" />
+          <path d="M1400 620 C1360 540 1320 480 1250 430" />
+          <path d="M1370 565 Q1390 545 1398 520 M1348 530 Q1370 510 1375 485 M1322 498 Q1342 478 1344 452 M1292 468 Q1308 446 1308 422" />
+        </g>
+      </svg>
+      <div class="container hero-inner">
+        <div class="hero-crest" aria-hidden="true">
+          <span class="crest-line"></span>
+          <svg viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="21" />
+            <circle cx="24" cy="24" r="17" opacity="0.5" />
+            <path d="M15 32V18a3 3 0 0 1 3-3h15v20H18a3 3 0 0 0 0 6h15" />
+            <path d="M20 21h9M20 25h6" />
+          </svg>
+          <span class="crest-line"></span>
+        </div>
+        <p class="eyebrow">An Open Academic Archive</p>
+        <h1 id="heroTitle">Resource World</h1>
+        <div class="gold-rule" aria-hidden="true"><span class="rule-diamond"></span></div>
+        <p class="hero-lead">
+          Notes, textbooks, and study resources organised with care by department —
+          a quiet place to find exactly what you need for your next chapter.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#departments">Explore Departments <svg><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn-outline" href="#about">About Resource World</a>
+        </div>
+        <p class="hero-credit">Designed &amp; developed by <span>Vaibhav Tiwari</span></p>
+      </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="section departments" id="departments" aria-labelledby="departmentsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 &mdash; The Collection</p>
+            <h2 id="departmentsTitle">Departments</h2>
+            <p class="section-desc">Organised shelves for your notes, textbooks, question papers, and references. Choose a shelf to add and view its resources.</p>
+          </div>
+          <div class="hub-search">
+            <svg aria-hidden="true"><use href="#i-search"></use></svg>
+            <label class="sr-only" for="deptSearch">Search departments or subjects</label>
+            <input type="search" id="deptSearch" placeholder="Search department or subject…" autocomplete="off" />
+          </div>
+        </div>
+        <div class="collection-meta">
+          <span id="resultCount">10 departments</span>
+          <span class="meta-sep" aria-hidden="true"></span>
+          <span>Open resources &middot; Organised by discipline</span>
+          <button type="button" class="inline-add-btn" id="inlineAddResourceBtn">+ Add your resource</button>
+        </div>
+        <div class="dept-grid" id="deptGrid" aria-live="polite">
+          <!-- Populated by app.js -->
+        </div>
+        <p class="empty-search" id="emptySearch" hidden>No department matches your search. Try a subject like “Algorithms” or “Thermodynamics”.</p>
+
+        <section class="dept-detail" id="deptDetail" aria-live="polite" hidden>
+          <div class="dept-detail-head">
+            <div>
+              <p class="eyebrow" id="detailEyebrow">Department Archive</p>
+              <h3 id="detailTitle"></h3>
+              <p class="dept-detail-sub" id="detailSub"></p>
+            </div>
+            <button type="button" class="detail-close" id="closeDeptDetailBtn" aria-label="Close resources">&times;</button>
+          </div>
+          <div class="resource-list" id="resourceList"></div>
+          <button type="button" class="btn btn-outline detail-add" id="detailAddBtn">+ Add a resource here</button>
+        </section>
+      </div>
+    </section>
+
+    <!-- About + Creator -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">02 &mdash; The Idea</p>
+          <h2 id="aboutTitle">Good notes deserve a good home.</h2>
+          <p>
+            Finding the right textbook or set of notes shouldn't take an afternoon of scrolling through scattered links.
+            Resource World brings together open study material in one calm, organised space — arranged by year and department,
+            with a clear path from question to answer.
+          </p>
+          <p>
+            Built for students who value clarity: concise structure, readable typography, and links that take you
+            straight to the material. Add your own notes, PDFs, and course links to any department — or create a
+            new shelf of your own — and they stay saved in your browser.
+          </p>
+        </div>
+        <aside class="creator-card" id="creator" aria-labelledby="creatorName">
+          <div class="monogram" aria-hidden="true">VT</div>
+          <p class="eyebrow">Design &amp; Development</p>
+          <h3 id="creatorName">Vaibhav Tiwari</h3>
+          <p class="creator-role">Creator of Resource World</p>
+          <div class="gold-rule small" aria-hidden="true"></div>
+          <p class="creator-note">
+            Built with the belief that an academic archive should feel as considered as the studies it supports.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Resource World</p>
+        <p class="footer-sub">An open academic archive, curated for curious minds.</p>
+      </div>
+      <div class="footer-right">
+        <p>Designed &amp; built by <strong>Vaibhav Tiwari</strong></p>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Owner Sign-in Modal (Add Resource gate) -->
+  <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle" aria-describedby="loginModalDesc" hidden>
+    <div class="modal-panel modal-sm login-panel">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Private Access</p>
+          <h2 id="loginModalTitle">Owner Sign-in</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeLoginModalBtn" aria-label="Close sign-in dialog">&times;</button>
+      </div>
+      <p class="login-desc" id="loginModalDesc">
+        Adding resources is reserved for the archive owner. Enter your username and password to continue.
+      </p>
+      <form id="loginForm" novalidate>
+        <div class="form-field">
+          <label for="loginUsernameInput">Username</label>
+          <input type="text" id="loginUsernameInput" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Enter username" required />
+        </div>
+        <div class="form-field">
+          <label for="loginPasswordInput">Password</label>
+          <input type="password" id="loginPasswordInput" name="password" autocomplete="current-password" placeholder="Enter password" required />
+        </div>
+        <label class="login-toggle" for="loginShowPassword">
+          <input type="checkbox" id="loginShowPassword" /> Show password
+        </label>
+        <p class="field-error login-error" id="loginError" role="alert"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelLoginBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="submitLoginBtn">Unlock &amp; Continue</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add / Edit Resource Modal -->
+  <div class="modal-backdrop" id="resourceModal" role="dialog" aria-modal="true" aria-labelledby="resourceModalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="resourceModalEyebrow">Your Contribution</p>
+          <h2 id="resourceModalTitle">Add a Resource</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeResourceModalBtn" aria-label="Close dialog">&times;</button>
+      </div>
+      <form id="resourceForm" novalidate>
+        <div class="form-field">
+          <label for="resourceTitleInput">Resource Title <span class="req">*</span></label>
+          <input type="text" id="resourceTitleInput" name="title" placeholder="e.g., Data Structures Lecture Notes" maxlength="140" required />
+          <p class="field-error" id="titleError" role="alert"></p>
+        </div>
+        <div class="form-field">
+          <label for="resourceDeptSelect">Department <span class="req">*</span></label>
+          <select id="resourceDeptSelect" name="department" required></select>
+          <div class="custom-dept-wrap" id="customDeptWrap" hidden>
+            <label class="sr-only" for="customDeptInput">New department name</label>
+            <input type="text" id="customDeptInput" placeholder="e.g., Artificial Intelligence" maxlength="80" />
+          </div>
+          <p class="field-error" id="deptError" role="alert"></p>
+        </div>
+        <div class="form-field">
+          <label for="resourceTagsInput">Subject / Tags <span class="opt">Optional</span></label>
+          <input type="text" id="resourceTagsInput" name="tags" placeholder="e.g., Algorithms, Midterm, Year 2" maxlength="160" />
+        </div>
+        <div class="form-field">
+          <label for="resourceUrlInput">Resource Link <span class="req">*</span></label>
+          <input type="url" id="resourceUrlInput" name="url" placeholder="https://example.com/notes.pdf" required />
+          <p class="field-hint">Direct link to notes, a PDF, a folder, or a course page (http:// or https://).</p>
+          <p class="field-error" id="urlError" role="alert"></p>
+        </div>
+        <div class="form-field">
+          <label for="resourceNotesInput">Notes <span class="opt">Optional</span></label>
+          <textarea id="resourceNotesInput" name="notes" rows="3" placeholder="A short description to help others know what's inside…" maxlength="500"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelResourceBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="saveResourceBtn">Save Resource</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirm Delete Modal -->
+  <div class="modal-backdrop" id="confirmModal" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="modal-panel modal-sm">
+      <h2 id="confirmTitle">Delete this resource?</h2>
+      <p class="confirm-msg" id="confirmMessage"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="cancelDeleteBtn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
