@@ -13,6 +13,13 @@ window.HUB_BUILTIN_RESOURCES = [
     url: "https://drive.google.com/drive/u/0/folders/1QTGyWm6q9nLxSjb-SgQyu2e3byrSZZQF"
   },
   {
+    department: "First Year",
+    title: "1st Year Resources – Folder 2",
+    tags: "First Year, Notes, Textbooks",
+    notes: "Additional Google Drive folder of first-year academic resources and study material.",
+    url: "https://drive.google.com/drive/folders/1sMfBwKKO0t-UXqoEAWXxHXWBkYVhJdeR?usp=drive_link"
+  },
+  {
     department: "Previous Year Questions",
     title: "IET RMLAU PYQs",
     tags: "IET RMLAU, Previous Year Questions, Exam Papers",
