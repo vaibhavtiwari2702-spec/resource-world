@@ -14,7 +14,7 @@ window.HUB_BUILTIN_RESOURCES = [
   },
   {
     department: "First Year",
-    title: "1st Year Resources – Folder 2",
+    title: "New resources in first year",
     tags: "First Year, Notes, Textbooks",
     notes: "Additional Google Drive folder of first-year academic resources and study material.",
     url: "https://drive.google.com/drive/folders/1sMfBwKKO0t-UXqoEAWXxHXWBkYVhJdeR?usp=drive_link"
