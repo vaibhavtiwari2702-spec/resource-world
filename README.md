@@ -2,13 +2,14 @@
 
 A curated academic archive that organises notes, textbooks, and study links by department — designed and developed by **Vaibhav Tiwari**.
 
-## Live site
+## Live sites
 
-<https://vaibhavtiwari2702-spec.github.io/resource-world/resource-hub/>
+- **Cloudflare:** <https://resource-world.vaibhavtiwari2702.workers.dev/>
+- **GitHub Pages:** <https://vaibhavtiwari2702-spec.github.io/resource-world/resource-hub/>
 
 ## Features
 
-- **8 department shelves:** First Year, Computer Science & Engineering, Electronics & Communication Engineering, Electrical Engineering, Civil Engineering, Mechanical Engineering, Information Technology, and Previous Year Questions.
+- **10 department shelves:** First Year, Computer Science & Engineering, Electronics & Communication Engineering, Electrical Engineering, Civil Engineering, Mechanical Engineering, Information Technology, Artificial Intelligence, Data Science, and Previous Year Questions.
 - **Built-in resources:** 1st Year Resources (Google Drive), Assignment – BME (bundled PDF), and IET RMLAU PYQs (Google Drive).
 - **Owner sign-in gate:** adding, editing, and deleting resources asks for the owner credentials. This is a client-side gate only — resources you add are stored in your own browser's LocalStorage.
 - **Live clock** in the header showing the local weekday, date, and time.
