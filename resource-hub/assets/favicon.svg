@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Resource World">
+  <rect width="64" height="64" rx="14" fill="#081c17" />
+  <g transform="translate(8 8)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="22" fill="#0b241d" stroke="#cba662" stroke-width="2.4" />
+    <circle cx="24" cy="24" r="17.5" stroke="#cba662" stroke-width="1.3" opacity="0.55" />
+    <path d="M15 32V18a3 3 0 0 1 3-3h15v20H18a3 3 0 0 0 0 6h15" stroke="#e3c485" stroke-width="2.4" />
+    <path d="M20 21h9M20 25h6" stroke="#e3c485" stroke-width="2.2" />
+  </g>
+</svg>
